@@ -1,50 +1,142 @@
-# Welcome to your Expo app 👋
+# Fitness Tracker App
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A modern and interactive Fitness Tracker App built with **React Native**, **TypeScript**, and **Expo**. The application enables users to log daily workouts, monitor calories burned, track workout duration, and view their daily fitness progress through a clean and intuitive dashboard.
 
-## Get started
+---
 
-1. Install dependencies
+## Features
 
-   ```bash
-   npm install
-   ```
+- Dashboard displaying daily fitness statistics
+- Log workouts through an interactive modal
+- Multiple workout types (Running, Walking, Cycling)
+- Automatic calorie calculation based on workout type and duration
+- Track total workout time
+- Count daily workouts
+- Daily goal progress tracking
+- Responsive and modern dark-themed UI
+- Floating action button for quick workout logging
 
-2. Start the app
+---
 
-   ```bash
-   npx expo start
-   ```
+## Technologies Used
 
-In the output, you'll find options to open the app in a
+- React Native
+- TypeScript
+- Expo
+- Expo Router
+- React Hooks
+- Ionicons
+- VS Code
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+---
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+## Project Structure
 
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
+```text
+CodeAlpha_FitnessTracker/
+├── app/
+│   ├── (tabs)/
+│   │   ├── _layout.tsx
+│   │   └── index.tsx
+│   └── _layout.tsx
+│
+├── assets/
+│
+├── components/
+│   ├── ui/
+│   │   ├── AddWorkoutModal.tsx
+│   │   ├── Header.tsx
+│   │   ├── StatCard.tsx
+│   │   └── WorkoutCard.tsx
+│   │
+│   ├── themed-text.tsx
+│   └── themed-view.tsx
+│
+├── constants/
+│   └── theme.ts
+│
+├── data/
+│   └── workouts.ts
+│
+├── hooks/
+│
+├── screenshots/
+│   ├── add_workout.png
+│   ├── dashboard.png
+│   ├── updated_dashboard.png
+│   └── workouts.png
+│
+├── package.json
+├── app.json
+├── tsconfig.json
+└── README.md
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+---
 
-## Learn more
+## Getting Started
 
-To learn more about developing your project with Expo, look at the following resources:
+1. Clone the repository:
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+```bash
+git clone https://github.com/maryamsakhawat09/CodeAlpha_FitnessTracker.git
+```
 
-## Join the community
+2. Navigate to the project folder:
 
-Join our community of developers creating universal apps.
+```bash
+cd CodeAlpha_FitnessTracker
+```
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+3. Install dependencies:
+
+```bash
+npm install
+```
+
+4. Start the development server:
+
+```bash
+npx expo start
+```
+
+---
+
+## Screenshots
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Add Workout
+![Add Workout](screenshots/add_workout.png)
+
+### Workout Options
+![Workout Logged](screenshots/workouts.png)
+
+### Updated Dashboard
+![Updated Dashboard](screenshots/updated_dashboard.png)
+
+---
+
+## Future Improvements
+
+- User authentication
+- Weekly and monthly workout statistics
+- Progress charts and graphs
+- Goal customization
+- Exercise categories and filtering
+- Workout history
+- Notifications and reminders
+- Integration with Google Fit or Apple Health
+- Dark and light theme support
+- Local database using SQLite or Firebase
+
+---
+
+## Author
+
+**Maryam Sakhawat**
+
+Electrical Engineering Student at NED University
+
+Developed as part of the **CodeAlpha Mobile App Development Internship**.
